@@ -1,0 +1,5 @@
+<div class="row" *ngIf="todo$ | async as todosInfo">
+    <div class="col-md-6 mb-4" *ngFor="let todo of todosInfo;trackBytodoid">
+        <app-todos [todoobj]="todo"></app-todos>
+    </div>
+</div>

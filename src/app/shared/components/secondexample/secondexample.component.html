@@ -1,0 +1,6 @@
+<div class="row" *ngIf="user$ | async as usersInfo">
+    <div class="col" *ngFor="let user of usersInfo;trackBypostid">
+      <app-usertable [userobj]="user"></app-usertable>
+        
+    </div>
+</div>

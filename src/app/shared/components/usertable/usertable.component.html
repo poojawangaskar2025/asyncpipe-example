@@ -1,0 +1,38 @@
+<div class="container mt-4">
+  <table class="table table-bordered">
+    <thead class="table-dark">
+      <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Address</th>
+        <th>Geo (Lat, Lng)</th>
+        <th>Phone</th>
+        <th>Website</th>
+        <th>Company</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>{{ userobj.id }}</td>
+        <td>{{ userobj.name }}</td>
+        <td>{{ userobj.username }}</td>
+        <td>{{ userobj.email }}</td>
+        <td>
+          {{ userobj.address.street }}, {{ userobj.address.suite }},
+          {{ userobj.address.city }},
+           {{ userobj.address.zipcode }}
+        </td>
+        <td>{{ userobj.address.geo.lat }} {{ userobj.address.geo.lng }}</td>
+        <td>{{ userobj.phone }}</td>
+        <td>{{ userobj.website }}</td>
+        <td>
+          {{ userobj.company.name }}
+          {{ userobj.company.catchPhrase }}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

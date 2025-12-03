@@ -1,0 +1,6 @@
+
+<div class="row" *ngIf="post$ | async as postsInfo">
+    <div class="col-md-4 mb-4" *ngFor="let post of postsInfo;trackBypostid">
+        <app-card [postobj]="post"></app-card>
+    </div>
+</div>
